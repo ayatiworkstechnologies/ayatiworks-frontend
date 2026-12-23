@@ -44,7 +44,7 @@ export default function CareersPage() {
       />
       <CareerSectionPage />
       <JoinUsTimeline steps={steps} />
-       {/* <LetsConnectForm />  */}
+       <LetsConnectForm /> 
              <CareersLastSection />
 
       <LifeAtAyatiworks />
